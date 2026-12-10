@@ -1,1 +1,23 @@
-
+{
+  "assertionMethod": [
+    "did:web:kosetech.github.io:DID1:dev1"
+  ],
+  "service": [],
+  "id": "did:web:kosetech.github.io:DID1:dev1",
+  "verificationMethod": [
+    {
+      "publicKeyMultibase": "z6MkjtjAkawG2Hw6wjXviMMHoeC5eHBqdPzG3veDgQ2kEE4A",
+      "controller": "did:web:kosetech.github.io:DID1:dev1",
+      "id": "did:web:kosetech.github.io:DID1:dev1#80cET1yAbuqe20OQOdDkZ2tiGpbROoJUUg9T8XJeFfo",
+      "type": "Ed25519VerificationKey2020"
+    }
+  ],
+  "@context": [
+    "https://www.w3.org/ns/did/v1",
+    "https://w3id.org/security/suites/ed25519-2020/v1"
+  ],
+  "alsoKnownAs": [],
+  "authentication": [
+    "did:web:kosetech.github.io:DID1:dev1"
+  ]
+}
